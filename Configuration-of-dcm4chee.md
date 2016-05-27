@@ -23,3 +23,7 @@ This will update the following configurations:
 
 ## Optional: Configure image compression
 At default configuration, received images are stored as received - in particular, no compression is performed. Lossless compression of received uncompressed images can be activated by attribute "CompressionRules" in the configuration page for the Storage SCP Service (service=StoreScp). E.g. set it to "JLSL", to compress all type of images received from any Storage SCU using JPEG-LS Lossless codec.
+
+
+## Security
+It is recommended to limit the server accessibility to a Local Network (LAN) as dcm4chee 2.x runs on JBoss 4.3. 
