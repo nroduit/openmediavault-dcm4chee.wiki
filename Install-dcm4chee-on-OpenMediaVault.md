@@ -6,7 +6,6 @@ References for installation:
 
 * http://www.openmediavault.org/
 * http://wiki.openmediavault.org/
-* http://en.jose-crispim.pt/artigos/armazenamento/armaz_art/06_openmediavault.html (old version)
 
 ## Configure openmediavault ##
 Once you have installed the system, these are the default access credentials.
@@ -31,3 +30,4 @@ In System > Update Manager, select all the packages and click on "Upgrade".
 1. Download the latest plugin (openmediavault-dcm4chee_x.x.x_all.deb) at https://github.com/nroduit/openmediavault-dcm4chee/releases
 1. In System > Plugin, click on "Upload" and select the file "openmediavault-dcm4chee_x.x.x_all.deb". If upgrading, select the plugin in System > Update Manager and click on "Upgrade".
 1. In Services > PACS, click on "Download and install/upgrade dcm4chee"
+
