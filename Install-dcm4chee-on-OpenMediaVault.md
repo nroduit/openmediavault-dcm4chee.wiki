@@ -31,3 +31,5 @@ In System > Update Manager, select all the packages and click on "Upgrade".
 1. In System > Plugin, click on "Upload" and select the file "openmediavault-dcm4chee_x.x.x_all.deb". If upgrading, select the plugin in System > Update Manager and click on "Upgrade".
 1. In Services > PACS, click on "Download and install/upgrade dcm4chee"
 
+
+## [[Configuration of dcm4chee|Configuration-of-dcm4chee]]
