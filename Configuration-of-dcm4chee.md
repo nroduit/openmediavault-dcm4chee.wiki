@@ -26,4 +26,16 @@ At default configuration, received images are stored as received - in particular
 
 
 ## Security
-It is recommended to limit the server accessibility to a Local Network (LAN) as dcm4chee 2.x runs on JBoss 4.3. 
+It is recommended to limit the server accessibility to a Local Network (LAN) as dcm4chee 2.x runs on JBoss 4.3.
+
+To protect the server against the known exploits:
+* Remove the folder deploy/management
+* Remove the folder deploy/http-invoker.sar
+* Remove the folder deploy/jboss-web.deployer/root.war
+* Rename the folder deploy/jmx-console.war by deploy/xxxxx.war (will change the web context of jmx-console)
+* Redirect all the web context to https:
+  * Change the configuration and certificates in deploy/jboss-web.deployer/server.xml
+  * Modify web.xml in deploy/dcm4chee-web-ear-3.0.7-mysql.ear and deploy/jmx-console.war: add in `<security-constraint>`:   
+   `<user-data-constraint>
+       <transport-guarantee>CONFIDENTIAL</transport-guarantee>
+    </user-data-constraint>`
