@@ -31,7 +31,7 @@ It is recommended to limit the server accessibility to a Local Network (LAN) as 
 To protect the server against the known exploits:
 * Remove the folder deploy/management
 * Remove the folder deploy/http-invoker.sar
-* Remove the folder deploy/jboss-web.deployer/root.war
+* Remove the folder deploy/jboss-web.deployer/ROOT.war
 * Rename the folder deploy/jmx-console.war by deploy/xxxxx.war (will change the web context of jmx-console)
 * Redirect all the web context to https:
   * Change the configuration and certificates in deploy/jboss-web.deployer/server.xml
