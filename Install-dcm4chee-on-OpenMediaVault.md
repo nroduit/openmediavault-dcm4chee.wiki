@@ -1,6 +1,8 @@
 ## Prerequisites ##
-1. Download iso at https://sourceforge.net/projects/openmediavault/files/2.1/
+1. Download iso at https://sourceforge.net/projects/openmediavault/files/4.1.3/
 1. Install it and configure it according to your locale and network setting
+
+Note: openmediavault 4 requires at least openmediavault-dcm4chee v4.0.0 or upper.
 
 References for installation:
 
