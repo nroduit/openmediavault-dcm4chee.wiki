@@ -8,17 +8,18 @@
 1. `sudo dpkg -i dcm4chee-weasis_x.x.x_all.deb`
 
 Start the PACS:
-sudo /etc/init.d/dcm4chee start
+`sudo /etc/init.d/dcm4chee start`
 
-CLI for PACS management (restart PACS): sudo /etc/init.d/dcm4chee {status|start|stop|restart}
-CLI for current log: tail -f /var/lib/dcm4chee/server/default/log/server.log
+CLI for PACS management (restart PACS): `sudo /etc/init.d/dcm4chee {status|start|stop|restart}`     
+CLI for current log: `tail -f /var/lib/dcm4chee/server/default/log/server.log`
 
 ## [[Configuration of dcm4chee|Configuration-of-dcm4chee]]
 
 ## Remove dcm4chee and Weasis ##
 
-* `sudo apt-get remove dcm4chee-weasis` or `sudo dpkg -r dcm4chee-weasis`
-* `sudo apt-get remove dcm4chee-mysql` or `sudo dpkg -r dcm4chee-mysql`      
+1. `sudo /etc/init.d/dcm4chee stop`
+1. `sudo apt-get remove dcm4chee-weasis` or `sudo dpkg -r dcm4chee-weasis`
+1. `sudo apt-get remove dcm4chee-mysql` or `sudo dpkg -r dcm4chee-mysql`      
   => will remove the binaries, but not the configuration or data files created by dcm4chee-mysql. It will also leave dependencies installed with it on installation time untouched.
   
 
