@@ -1,9 +1,9 @@
-WARNING: database issue pending with Openmediavault 4.1 (in debian 9 mysql is replaced with mariadb which has different behaviors)
+**WARNING**: database issue with Openmediavault 4.1 (in debian 9 mysql is replaced with mariadb which has different behaviors)
 
 root@openmediavault:~# mysql -u root pacsdb < /var/lib/dcm4chee/sql/create.mysql     
 ERROR 1709 (HY000) at line 23: Index column size too large. The maximum column size is 767 bytes.
 
-=> So prefer to [[install dcm4chee on Debian-based distribution|Install-dcm4chee-on-Debian-based-distribution]]
+=> pending resolution of the problem, prefer to [[install dcm4chee on Debian-based distribution|Install-dcm4chee-on-Debian-based-distribution]]
 
 
 ## Prerequisites ##
