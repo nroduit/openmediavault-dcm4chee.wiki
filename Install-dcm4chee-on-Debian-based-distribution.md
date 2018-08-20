@@ -1,10 +1,17 @@
 ## Install/Upgrade dcm4chee and Weasis ##
 
 1. Download the latest dcm4chee-mysql_x.x.x_all.deb and dcm4chee-weasis_x.x.x_all.deb at https://github.com/nroduit/openmediavault-dcm4chee/releases
+1. `sudo apt-get install mysql-server`   
 1. `sudo dpkg -i dcm4chee-mysql_x.x.x_all.deb`   
-   => may have dependency errors, execute the next command to install the dependencies.
-1. `sudo apt-get -f install`
+   => may have dependency errors, execute the next command to install the dependencies.     
+   `sudo apt-get -f install`
 1. `sudo dpkg -i dcm4chee-weasis_x.x.x_all.deb`
+
+Start the PACS:
+sudo /etc/init.d/dcm4chee start
+
+CLI for PACS management (restart PACS): sudo /etc/init.d/dcm4chee {status|start|stop|restart}
+CLI for current log: tail -f /var/lib/dcm4chee/server/default/log/server.log
 
 ## [[Configuration of dcm4chee|Configuration-of-dcm4chee]]
 
