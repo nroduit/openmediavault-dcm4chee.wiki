@@ -4,7 +4,7 @@ For more information, go to https://dcm4che.atlassian.net/wiki/display/ee2/home
 Connect to the Web Interface at http://localhost:8080/dcm4chee-web3/ of the archive using any Web Browser. You should get the User Login Screen. Login in using default Administrator account 'admin', with password 'admin'.
 
 ## Change the storage location
-* Connect to JBoss's JMX Console at http://localhost:8080/jmx-console/ and login using also the Administrator account 'admin', with password 'admin'.
+* Connect to JBoss's JMX Console at http://localhost:8080/jmx-console/ (http://localhost:8080/admin-dcm4chee/ or from version 4.0.0) and login using also the Administrator account 'admin', with password 'admin'.
 * Follow the link "group=ONLINE_STORAGE,service=FileSystemMgt" to the configuration page for File System Management service under the "dcm4chee.archive" heading.
 * Invoke the operation addRWFileSystem(), with argument dirPath specifying the directory, where the archive shall store received objects/images.
 
@@ -26,6 +26,9 @@ At default configuration, received images are stored as received - in particular
 
 
 ## Security
+
+Note: all these recommendations are automitically applied from the version 4.0.0
+
 It is recommended to limit the server accessibility as dcm4chee 2.x runs on the old JBoss 4.3.
 
 To protect the server against the known exploits (see https://github.com/joaomatosf/jexboss):
