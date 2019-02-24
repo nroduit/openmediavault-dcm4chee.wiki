@@ -38,7 +38,7 @@ To protect the server against the known exploits (see https://github.com/joaomat
 * Rename the folder deploy/jmx-console.war by deploy/xxxxx.war (will change the web context of jmx-console)
 * Redirect all the web context to https:
   * Change the configuration and certificates in deploy/jboss-web.deployer/server.xml
-  * Modify web.xml in deploy/dcm4chee-web-ear-3.0.7-mysql.ear and deploy/jmx-console.war:
+  * Modify web.xml in deploy/dcm4chee-web-ear-3.0.7-psql.ear and deploy/jmx-console.war:
 ```xml
    <security-constraint>
      ...
