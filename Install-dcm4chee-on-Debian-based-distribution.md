@@ -15,7 +15,7 @@ CLI for current log: `tail -f /var/lib/dcm4chee/server/default/log/server.log`
 
 ## [[Configuration of dcm4chee|Configuration-of-dcm4chee]]
 
-## Remove dcm4chee and Weasis ##
+## Remove dcm4chee ##
 
 1. `sudo service dcm4chee stop`
 1. `sudo apt-get remove dcm4chee-psql` or `sudo dpkg -r dcm4chee-psql`      
