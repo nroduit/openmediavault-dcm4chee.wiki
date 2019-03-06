@@ -24,6 +24,8 @@ This will update the following configurations:
 ## Optional: Configure image compression
 At default configuration, received images are stored as received - in particular, no compression is performed. Lossless compression of received uncompressed images can be activated by attribute "CompressionRules" in the configuration page for the Storage SCP Service (service=StoreScp). E.g. set it to "JLSL", to compress all type of images received from any Storage SCU using JPEG-LS Lossless codec.
 
+## Optional: Configure Weasis to be the default viewer
+[Install Weasis](https://nroduit.github.io/en/getting-started/dcm4chee/#for-dcm4chee-web3)
 
 ## Security
 
