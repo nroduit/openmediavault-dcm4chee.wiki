@@ -13,7 +13,7 @@ Start the PACS:
 CLI for PACS management (restart PACS): `sudo service dcm4chee {status|start|stop|restart}`     
 CLI for current log: `tail -f /var/lib/dcm4chee/server/default/log/server.log`
 
-Note: in case of db connection error, try to replace the postgres client located in /var/lib/dcm4chee/server/default/lib/postgresql-x.x with the [postgres client related to your db version (jre7)](https://jdbc.postgresql.org/download.html).
+Note: in case of db connection error, try to replace the postgres client located in /var/lib/dcm4chee/server/default/lib/postgresql-x.x.jar with the [postgres client related to your db version (jre7)](https://jdbc.postgresql.org/download.html).
 ## [[Configuration of dcm4chee|Configuration-of-dcm4chee]]
 
 ## Remove dcm4chee ##
